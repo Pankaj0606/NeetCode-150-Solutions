@@ -73,3 +73,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Backtracking | [Subsets II](./Backtracking/Subsets_II) | ✅ Completed |
 | Backtracking | [Generate Parentheses](./Backtracking/Generate_Parentheses) | ✅ Completed |
 | Backtracking | [Word Search](./Backtracking/Word_Search) | ✅ Completed |
+| Backtracking | [Palindrome Partitioning](./Backtracking/Palindrome_Partitioning) | ✅ Completed |
