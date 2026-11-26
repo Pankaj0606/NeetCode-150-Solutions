@@ -75,3 +75,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Backtracking | [Word Search](./Backtracking/Word_Search) | ✅ Completed |
 | Backtracking | [Palindrome Partitioning](./Backtracking/Palindrome_Partitioning) | ✅ Completed |
 | Backtracking | [Letter Combinations of a Phone Number](./Backtracking/Letter_Combinations_of_a_Phone_Number) | ✅ Completed |
+| Backtracking | [N-Queens](./Backtracking/N-Queens) | ✅ Completed |
