@@ -76,3 +76,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Backtracking | [Palindrome Partitioning](./Backtracking/Palindrome_Partitioning) | ✅ Completed |
 | Backtracking | [Letter Combinations of a Phone Number](./Backtracking/Letter_Combinations_of_a_Phone_Number) | ✅ Completed |
 | Backtracking | [N-Queens](./Backtracking/N-Queens) | ✅ Completed |
+| Heap / Priority Queue | [Kth Largest Element in a Stream](./Heap__Priority_Queue/Kth_Largest_Element_in_a_Stream) | ✅ Completed |
