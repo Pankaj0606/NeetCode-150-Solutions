@@ -78,3 +78,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Backtracking | [N-Queens](./Backtracking/N-Queens) | ✅ Completed |
 | Heap / Priority Queue | [Kth Largest Element in a Stream](./Heap__Priority_Queue/Kth_Largest_Element_in_a_Stream) | ✅ Completed |
 | Heap / Priority Queue | [Last Stone Weight](./Heap__Priority_Queue/Last_Stone_Weight) | ✅ Completed |
+| Heap / Priority Queue | [K Closest Points to Origin](./Heap__Priority_Queue/K_Closest_Points_to_Origin) | ✅ Completed |
