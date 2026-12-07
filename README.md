@@ -84,3 +84,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Heap / Priority Queue | [Design Twitter](./Heap__Priority_Queue/Design_Twitter) | ✅ Completed |
 | Heap / Priority Queue | [Find Median From Data Stream](./Heap__Priority_Queue/Find_Median_From_Data_Stream) | ✅ Completed |
 | Intervals | [Insert Interval](./Intervals/Insert_Interval) | ✅ Completed |
+| Intervals | [Merge Intervals](./Intervals/Merge_Intervals) | ✅ Completed |
