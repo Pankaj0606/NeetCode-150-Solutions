@@ -85,3 +85,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Heap / Priority Queue | [Find Median From Data Stream](./Heap__Priority_Queue/Find_Median_From_Data_Stream) | ✅ Completed |
 | Intervals | [Insert Interval](./Intervals/Insert_Interval) | ✅ Completed |
 | Intervals | [Merge Intervals](./Intervals/Merge_Intervals) | ✅ Completed |
+| Intervals | [Non-overlapping Intervals](./Intervals/Non-overlapping_Intervals) | ✅ Completed |
