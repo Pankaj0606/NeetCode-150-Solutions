@@ -86,3 +86,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Intervals | [Insert Interval](./Intervals/Insert_Interval) | ✅ Completed |
 | Intervals | [Merge Intervals](./Intervals/Merge_Intervals) | ✅ Completed |
 | Intervals | [Non-overlapping Intervals](./Intervals/Non-overlapping_Intervals) | ✅ Completed |
+| Intervals | [Meeting Rooms](./Intervals/Meeting_Rooms) | ✅ Completed |
