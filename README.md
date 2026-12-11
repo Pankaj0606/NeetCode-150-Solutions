@@ -87,3 +87,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Intervals | [Merge Intervals](./Intervals/Merge_Intervals) | ✅ Completed |
 | Intervals | [Non-overlapping Intervals](./Intervals/Non-overlapping_Intervals) | ✅ Completed |
 | Intervals | [Meeting Rooms](./Intervals/Meeting_Rooms) | ✅ Completed |
+| Intervals | [Meeting Rooms II](./Intervals/Meeting_Rooms_II) | ✅ Completed |
