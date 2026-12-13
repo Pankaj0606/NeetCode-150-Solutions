@@ -88,3 +88,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Intervals | [Non-overlapping Intervals](./Intervals/Non-overlapping_Intervals) | ✅ Completed |
 | Intervals | [Meeting Rooms](./Intervals/Meeting_Rooms) | ✅ Completed |
 | Intervals | [Meeting Rooms II](./Intervals/Meeting_Rooms_II) | ✅ Completed |
+| Intervals | [Minimum Interval to Include Each Query](./Intervals/Minimum_Interval_to_Include_Each_Query) | ✅ Completed |
