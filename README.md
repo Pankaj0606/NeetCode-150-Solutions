@@ -90,3 +90,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Intervals | [Meeting Rooms II](./Intervals/Meeting_Rooms_II) | ✅ Completed |
 | Intervals | [Minimum Interval to Include Each Query](./Intervals/Minimum_Interval_to_Include_Each_Query) | ✅ Completed |
 | Greedy | [Maximum Subarray](./Greedy/Maximum_Subarray) | ✅ Completed |
+| Greedy | [Jump Game](./Greedy/Jump_Game) | ✅ Completed |
