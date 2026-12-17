@@ -92,3 +92,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Greedy | [Maximum Subarray](./Greedy/Maximum_Subarray) | ✅ Completed |
 | Greedy | [Jump Game](./Greedy/Jump_Game) | ✅ Completed |
 | Greedy | [Jump Game II](./Greedy/Jump_Game_II) | ✅ Completed |
+| Greedy | [Gas Station](./Greedy/Gas_Station) | ✅ Completed |
