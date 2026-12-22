@@ -97,3 +97,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Greedy | [Merge Triplets to Form Target](./Greedy/Merge_Triplets_to_Form_Target) | ✅ Completed |
 | Greedy | [Partition Labels](./Greedy/Partition_Labels) | ✅ Completed |
 | Greedy | [Valid Parenthesis String](./Greedy/Valid_Parenthesis_String) | ✅ Completed |
+| Graphs | [Number of Islands](./Graphs/Number_of_Islands) | ✅ Completed |
