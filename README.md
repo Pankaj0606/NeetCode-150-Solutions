@@ -104,3 +104,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Graphs | [Rotting Fruit](./Graphs/Rotting_Fruit) | ✅ Completed |
 | Graphs | [Pacific Atlantic Water Flow](./Graphs/Pacific_Atlantic_Water_Flow) | ✅ Completed |
 | Graphs | [Surrounded Regions](./Graphs/Surrounded_Regions) | ✅ Completed |
+| Graphs | [Course Schedule](./Graphs/Course_Schedule) | ✅ Completed |
