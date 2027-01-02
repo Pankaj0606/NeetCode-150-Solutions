@@ -106,3 +106,4 @@ An automated repository archiving daily Data Structures & Algorithms solutions i
 | Graphs | [Surrounded Regions](./Graphs/Surrounded_Regions) | ✅ Completed |
 | Graphs | [Course Schedule](./Graphs/Course_Schedule) | ✅ Completed |
 | Graphs | [Course Schedule II](./Graphs/Course_Schedule_II) | ✅ Completed |
+| Graphs | [Graph Valid Tree](./Graphs/Graph_Valid_Tree) | ✅ Completed |
